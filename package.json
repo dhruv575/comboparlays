@@ -1,0 +1,12 @@
+{
+  "name": "combowatch",
+  "version": "1.0.0",
+  "description": "Kalshi Combo Sports Checker",
+  "dependencies": {
+    "node-fetch": "^2.7.0"
+  },
+  "engines": {
+    "node": "18.x"
+  }
+}
+
